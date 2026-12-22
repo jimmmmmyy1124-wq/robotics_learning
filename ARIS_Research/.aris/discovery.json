@@ -1,0 +1,602 @@
+[
+  [
+    "aris:ablation-planner",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\ablation-planner\\SKILL.md"
+  ],
+  [
+    "aris:alphaxiv",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\alphaxiv\\SKILL.md"
+  ],
+  [
+    "aris:analyze-results",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\analyze-results\\SKILL.md"
+  ],
+  [
+    "aris:arxiv",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\arxiv\\SKILL.md"
+  ],
+  [
+    "aris:auto-paper-improvement-loop",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\auto-paper-improvement-loop\\SKILL.md"
+  ],
+  [
+    "aris:auto-review-loop",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\auto-review-loop\\SKILL.md"
+  ],
+  [
+    "aris:auto-review-loop-llm",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\auto-review-loop-llm\\SKILL.md"
+  ],
+  [
+    "aris:auto-review-loop-minimax",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\auto-review-loop-minimax\\SKILL.md"
+  ],
+  [
+    "aris:citation-audit",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\citation-audit\\SKILL.md"
+  ],
+  [
+    "aris:citation-crosscheck",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\citation-crosscheck\\SKILL.md"
+  ],
+  [
+    "aris:claims-drafting",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\claims-drafting\\SKILL.md"
+  ],
+  [
+    "aris:comm-lit-review",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\comm-lit-review\\SKILL.md"
+  ],
+  [
+    "aris:deepxiv",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\deepxiv\\SKILL.md"
+  ],
+  [
+    "aris:dse-loop",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\dse-loop\\SKILL.md"
+  ],
+  [
+    "aris:embodiment-description",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\embodiment-description\\SKILL.md"
+  ],
+  [
+    "aris:exa-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\exa-search\\SKILL.md"
+  ],
+  [
+    "aris:experiment-audit",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\experiment-audit\\SKILL.md"
+  ],
+  [
+    "aris:experiment-bridge",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\experiment-bridge\\SKILL.md"
+  ],
+  [
+    "aris:experiment-plan",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\experiment-plan\\SKILL.md"
+  ],
+  [
+    "aris:experiment-queue",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\experiment-queue\\SKILL.md"
+  ],
+  [
+    "aris:feishu-notify",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\feishu-notify\\SKILL.md"
+  ],
+  [
+    "aris:figure-description",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\figure-description\\SKILL.md"
+  ],
+  [
+    "aris:figure-spec",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\figure-spec\\SKILL.md"
+  ],
+  [
+    "aris:firecrawl-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\firecrawl-search\\SKILL.md"
+  ],
+  [
+    "aris:formula-derivation",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\formula-derivation\\SKILL.md"
+  ],
+  [
+    "aris:gemini-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\gemini-search\\SKILL.md"
+  ],
+  [
+    "aris:grant-proposal",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\grant-proposal\\SKILL.md"
+  ],
+  [
+    "aris:idea-creator",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\idea-creator\\SKILL.md"
+  ],
+  [
+    "aris:idea-discovery",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\idea-discovery\\SKILL.md"
+  ],
+  [
+    "aris:idea-discovery-robot",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\idea-discovery-robot\\SKILL.md"
+  ],
+  [
+    "aris:integrity-forensics",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\integrity-forensics\\SKILL.md"
+  ],
+  [
+    "aris:interview-cheatsheet",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\interview-cheatsheet\\SKILL.md"
+  ],
+  [
+    "aris:invention-structuring",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\invention-structuring\\SKILL.md"
+  ],
+  [
+    "aris:jurisdiction-format",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\jurisdiction-format\\SKILL.md"
+  ],
+  [
+    "aris:keenable-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\keenable-search\\SKILL.md"
+  ],
+  [
+    "aris:kill-argument",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\kill-argument\\SKILL.md"
+  ],
+  [
+    "aris:lean-formalize",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\lean-formalize\\SKILL.md"
+  ],
+  [
+    "aris:mermaid-diagram",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\mermaid-diagram\\SKILL.md"
+  ],
+  [
+    "aris:meta-apply",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\meta-apply\\SKILL.md"
+  ],
+  [
+    "aris:meta-optimize",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\meta-optimize\\SKILL.md"
+  ],
+  [
+    "aris:monitor-experiment",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\monitor-experiment\\SKILL.md"
+  ],
+  [
+    "aris:novelty-check",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\novelty-check\\SKILL.md"
+  ],
+  [
+    "aris:openalex",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\openalex\\SKILL.md"
+  ],
+  [
+    "aris:overleaf-sync",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\overleaf-sync\\SKILL.md"
+  ],
+  [
+    "aris:paper-claim-audit",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-claim-audit\\SKILL.md"
+  ],
+  [
+    "aris:paper-compile",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-compile\\SKILL.md"
+  ],
+  [
+    "aris:paper-figure",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-figure\\SKILL.md"
+  ],
+  [
+    "aris:paper-illustration",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-illustration\\SKILL.md"
+  ],
+  [
+    "aris:paper-illustration-image2",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-illustration-image2\\SKILL.md"
+  ],
+  [
+    "aris:paper-plan",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-plan\\SKILL.md"
+  ],
+  [
+    "aris:paper-poster",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-poster\\SKILL.md"
+  ],
+  [
+    "aris:paper-poster-html",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-poster-html\\SKILL.md"
+  ],
+  [
+    "aris:paper-slides",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-slides\\SKILL.md"
+  ],
+  [
+    "aris:paper-talk",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-talk\\SKILL.md"
+  ],
+  [
+    "aris:paper-write",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-write\\SKILL.md"
+  ],
+  [
+    "aris:paper-writing",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\paper-writing\\SKILL.md"
+  ],
+  [
+    "aris:patent-novelty-check",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\patent-novelty-check\\SKILL.md"
+  ],
+  [
+    "aris:patent-pipeline",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\patent-pipeline\\SKILL.md"
+  ],
+  [
+    "aris:patent-review",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\patent-review\\SKILL.md"
+  ],
+  [
+    "aris:pixel-art",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\pixel-art\\SKILL.md"
+  ],
+  [
+    "aris:prior-art-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\prior-art-search\\SKILL.md"
+  ],
+  [
+    "aris:proof-checker",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\proof-checker\\SKILL.md"
+  ],
+  [
+    "aris:proof-orchestrator",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\proof-orchestrator\\SKILL.md"
+  ],
+  [
+    "aris:proof-writer",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\proof-writer\\SKILL.md"
+  ],
+  [
+    "aris:qzcli",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\qzcli\\SKILL.md"
+  ],
+  [
+    "aris:rebuttal",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\rebuttal\\SKILL.md"
+  ],
+  [
+    "aris:render-html",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\render-html\\SKILL.md"
+  ],
+  [
+    "aris:research-implement-feature",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-implement-feature\\SKILL.md"
+  ],
+  [
+    "aris:research-lit",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-lit\\SKILL.md"
+  ],
+  [
+    "aris:research-pipeline",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-pipeline\\SKILL.md"
+  ],
+  [
+    "aris:research-refine",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-refine\\SKILL.md"
+  ],
+  [
+    "aris:research-refine-pipeline",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-refine-pipeline\\SKILL.md"
+  ],
+  [
+    "aris:research-review",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-review\\SKILL.md"
+  ],
+  [
+    "aris:research-wiki",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\research-wiki\\SKILL.md"
+  ],
+  [
+    "aris:resubmit-pipeline",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\resubmit-pipeline\\SKILL.md"
+  ],
+  [
+    "aris:result-to-claim",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\result-to-claim\\SKILL.md"
+  ],
+  [
+    "aris:run-experiment",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\run-experiment\\SKILL.md"
+  ],
+  [
+    "aris:semantic-scholar",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\semantic-scholar\\SKILL.md"
+  ],
+  [
+    "aris:serverless-modal",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\serverless-modal\\SKILL.md"
+  ],
+  [
+    "aris:slides-polish",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\slides-polish\\SKILL.md"
+  ],
+  [
+    "aris:specification-writing",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\specification-writing\\SKILL.md"
+  ],
+  [
+    "aris:system-profile",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\system-profile\\SKILL.md"
+  ],
+  [
+    "aris:training-check",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\training-check\\SKILL.md"
+  ],
+  [
+    "aris:vast-gpu",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\vast-gpu\\SKILL.md"
+  ],
+  [
+    "aris:web-debug-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\web-debug-search\\SKILL.md"
+  ],
+  [
+    "aris:webrouter-search",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\webrouter-search\\SKILL.md"
+  ],
+  [
+    "aris:wiki-enrich",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\wiki-enrich\\SKILL.md"
+  ],
+  [
+    "aris:writing-systems-papers",
+    true,
+    "repo",
+    "C:\\Users\\Jimmy Yuan\\AppData\\Local\\ARIS\\Auto-claude-code-research-in-sleep\\skills\\skills-codex\\writing-systems-papers\\SKILL.md"
+  ],
+  [
+    "documents:documents",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\documents\\26.1123.11515\\skills\\documents\\SKILL.md"
+  ],
+  [
+    "pdf:pdf",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\pdf\\26.1123.11515\\skills\\pdf\\SKILL.md"
+  ],
+  [
+    "presentations:Presentations",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1123.11515\\skills\\presentations\\SKILL.md"
+  ],
+  [
+    "spreadsheets:Spreadsheets",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\spreadsheets\\SKILL.md"
+  ],
+  [
+    "spreadsheets:excel-live-control",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1123.11515\\skills\\excel-live-control\\SKILL.md"
+  ],
+  [
+    "template-creator:template-creator",
+    true,
+    "user",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\plugins\\cache\\openai-primary-runtime\\template-creator\\26.1123.11515\\skills\\template-creator\\SKILL.md"
+  ],
+  [
+    "imagegen",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\imagegen\\SKILL.md"
+  ],
+  [
+    "openai-docs",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\openai-docs\\SKILL.md"
+  ],
+  [
+    "plugin-creator",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\plugin-creator\\SKILL.md"
+  ],
+  [
+    "review-agent",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\review-agent\\SKILL.md"
+  ],
+  [
+    "skill-creator",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\skill-creator\\SKILL.md"
+  ],
+  [
+    "skill-installer",
+    true,
+    "system",
+    "D:\\Software\\_download\\OpenAI\\Codex\\home\\skills\\.system\\skill-installer\\SKILL.md"
+  ]
+]

@@ -1,0 +1,113 @@
+
+ARIS Project Install
+  Project:  D:\robotics_learning\ARIS_Research
+  Platform: codex
+  Repo:     C:\Users\Jimmy Yuan\AppData\Local\ARIS\Auto-claude-code-research-in-sleep
+  Target:   D:\robotics_learning\ARIS_Research\.agents\skills
+  Mode:     APPLY
+
+Selection: 88 of 88 upstream skills
+
+ARIS Windows Install Plan
+  Mode: APPLY
+  CREATE: 89
+  ADOPT: 0
+  UPDATE_TARGET: 0
+  REUSE: 0
+  REMOVE: 0
+  CONFLICT: 0
+
+Applying:
+  + ablation-planner
+  + alphaxiv
+  + analyze-results
+  + arxiv
+  + auto-paper-improvement-loop
+  + auto-review-loop
+  + auto-review-loop-llm
+  + auto-review-loop-minimax
+  + citation-audit
+  + citation-crosscheck
+  + claims-drafting
+  + comm-lit-review
+  + deepxiv
+  + dse-loop
+  + embodiment-description
+  + exa-search
+  + experiment-audit
+  + experiment-bridge
+  + experiment-plan
+  + experiment-queue
+  + feishu-notify
+  + figure-description
+  + figure-spec
+  + firecrawl-search
+  + formula-derivation
+  + gemini-search
+  + grant-proposal
+  + idea-creator
+  + idea-discovery
+  + idea-discovery-robot
+  + integrity-forensics
+  + interview-cheatsheet
+  + invention-structuring
+  + jurisdiction-format
+  + keenable-search
+  + kill-argument
+  + lean-formalize
+  + mermaid-diagram
+  + meta-apply
+  + meta-optimize
+  + monitor-experiment
+  + novelty-check
+  + openalex
+  + overleaf-sync
+  + paper-claim-audit
+  + paper-compile
+  + paper-figure
+  + paper-illustration
+  + paper-illustration-image2
+  + paper-plan
+  + paper-poster
+  + paper-poster-html
+  + paper-slides
+  + paper-talk
+  + paper-write
+  + paper-writing
+  + patent-novelty-check
+  + patent-pipeline
+  + patent-review
+  + pixel-art
+  + prior-art-search
+  + proof-checker
+  + proof-orchestrator
+  + proof-writer
+  + qzcli
+  + rebuttal
+  + render-html
+  + research-implement-feature
+  + research-lit
+  + research-pipeline
+  + research-refine
+  + research-refine-pipeline
+  + research-review
+  + research-wiki
+  + resubmit-pipeline
+  + result-to-claim
+  + run-experiment
+  + semantic-scholar
+  + serverless-modal
+  + shared-references
+  + slides-polish
+  + specification-writing
+  + system-profile
+  + training-check
+  + vast-gpu
+  + web-debug-search
+  + webrouter-search
+  + wiki-enrich
+  + writing-systems-papers
+  + .aris\tools
+  + global pointer C:\Users\Jimmy Yuan\.aris\repo -> C:\Users\Jimmy Yuan\AppData\Local\ARIS\Auto-claude-code-research-in-sleep
+
+Install complete. Managed entries: 89

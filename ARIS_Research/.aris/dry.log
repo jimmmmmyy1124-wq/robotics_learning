@@ -1,0 +1,21 @@
+
+ARIS Project Install
+  Project:  D:\robotics_learning\ARIS_Research
+  Platform: codex
+  Repo:     C:\Users\Jimmy Yuan\AppData\Local\ARIS\Auto-claude-code-research-in-sleep
+  Target:   D:\robotics_learning\ARIS_Research\.agents\skills
+  Mode:     DRY-RUN
+
+Selection: 88 of 88 upstream skills
+
+ARIS Windows Install Plan
+  Mode: DRY-RUN
+  CREATE: 89
+  ADOPT: 0
+  UPDATE_TARGET: 0
+  REUSE: 0
+  REMOVE: 0
+  CONFLICT: 0
+  (dry-run) junction D:\robotics_learning\ARIS_Research\.aris\tools -> C:\Users\Jimmy Yuan\AppData\Local\ARIS\Auto-claude-code-research-in-sleep\tools
+
+(dry-run) no changes made
